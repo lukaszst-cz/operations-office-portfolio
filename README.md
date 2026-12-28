@@ -6,7 +6,7 @@ To portfolio pokazuje, jak łączę doświadczenie w **transporcie, flocie, admi
 
 - [Strona główna portfolio](https://lukaszst-cz.github.io/operations-office-portfolio/)
 - [Profil zawodowy](https://lukaszst-cz.github.io/operations-office-portfolio/operacje-biuro.html)
-- [Interaktywne CV i portfolio](https://lukaszst-cz.github.io/operations-office-portfolio/cv.html)
+- [Portfolio: 59 projektów](https://lukaszst-cz.github.io/operations-office-portfolio/portfolio.html)
 - [Katalog aplikacji i demonstracji](https://lukaszst-cz.github.io/operations-office-portfolio/aplikacje.html)
 - [TransportFlow 360: mapa procesu](https://lukaszst-cz.github.io/operations-office-portfolio/transportflow-360/proces.html)
 - [TransportFlow 360: portal ról](https://lukaszst-cz.github.io/operations-office-portfolio/transportflow-360/portal/)
